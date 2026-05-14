@@ -1,0 +1,13 @@
+text,label,predicted_label,predicted_probability,prob_negative,prob_neutral,prob_positive
+kills the tree even though i'm only in the app.,negative,negative,0.6112986207008362,0.6112986207008362,0.18868348002433777,0.20001785457134247
+cannot open it any more,negative,negative,0.6529898643493652,0.6529898643493652,0.21091262996196747,0.1360975205898285
+i think tim needs to get an ipad if he's complaining about a doc with <number> 's of pages on his phone? clean the cobwebs out of your wallet!,neutral,negative,0.5771782994270325,0.5771782994270325,0.14269262552261353,0.28012901544570923
+good apps for photo editing,positive,positive,0.6434780955314636,0.22707512974739075,0.12944680452346802,0.6434780955314636
+i will use the app but only in the <url> let's <url> hope this helps,neutral,negative,0.40475085377693176,0.40475085377693176,0.33935147523880005,0.2558977007865906
+very useful to book hotels,positive,positive,0.5196423530578613,0.2375791221857071,0.24277850985527039,0.5196423530578613
+"it would be cooler if you could mix and match the pants, shoes, shirts, jackets, etc. instead of having to choose from predetermined outfits. i want to make my own outfit!",positive,positive,0.6609419584274292,0.209292933344841,0.1297650933265686,0.6609419584274292
+"love being able to edit the raw photos my galaxy s <number> edge takes. much more convenient to edit on phone then in desktop lightroom. only problem i have is raw photos don't show up in app right away, seems i have to restart the phone for them to index, force closing the app and reopening doesn't work.",positive,negative,0.4992738664150238,0.4992738664150238,0.22410334646701813,0.2766227424144745
+way too many advertisements,positive,negative,0.5108951330184937,0.5108951330184937,0.18628934025764465,0.3028155565261841
+needs graduated filter/local adjustment asap!,neutral,negative,0.4958706498146057,0.4958706498146057,0.2859433591365814,0.21818597614765167
+"there is no way to search or jump to the pages i want. so, in a <number> page document, i have to page down until i get to where i want. very poor!",neutral,negative,0.5123344659805298,0.5123344659805298,0.23818029463291168,0.2494852989912033
+it's better than the other photo editors,neutral,positive,0.5499610304832458,0.24710430204868317,0.20293469727039337,0.5499610304832458
